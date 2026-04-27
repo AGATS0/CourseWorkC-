@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "Hash": "ADKNHa8nnVLH4PxeLNJw+hBmmKLGJYdv1hBSNvhVBcc=",
+  "Source": "APIWorkKurs",
+  "BasePath": "_content/APIWorkKurs",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "APIWorkKurs\\wwwroot",
+      "Source": "APIWorkKurs",
+      "ContentRoot": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\",
+      "BasePath": "_content/APIWorkKurs",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\bookings.html",
+      "SourceId": "APIWorkKurs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\",
+      "BasePath": "_content/APIWorkKurs",
+      "RelativePath": "bookings.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\bookings.html"
+    },
+    {
+      "Identity": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\index.html",
+      "SourceId": "APIWorkKurs",
+      "SourceType": "Discovered",
+      "ContentRoot": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\",
+      "BasePath": "_content/APIWorkKurs",
+      "RelativePath": "index.html",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\index.html"
+    }
+  ]
+}

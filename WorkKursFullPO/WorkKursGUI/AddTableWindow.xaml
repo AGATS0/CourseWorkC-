@@ -1,0 +1,98 @@
+﻿<Window x:Class="WorkKursGUI.AddTableWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление столика" 
+        Height="361" Width="400" 
+        WindowStartupLocation="CenterOwner"
+        Background="#F0F2F5"
+        FontFamily="Segoe UI"
+        ResizeMode="NoResize">
+
+    <Window.Resources>
+        <Style x:Key="HeaderStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="22"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="#1976D2"/>
+            <Setter Property="HorizontalAlignment" Value="Center"/>
+            <Setter Property="Margin" Value="0,10,0,20"/>
+        </Style>
+
+        <Style x:Key="LabelStyle" TargetType="TextBlock">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="#2C3E50"/>
+            <Setter Property="Margin" Value="0,10,0,5"/>
+        </Style>
+
+        <Style x:Key="TextBoxStyle" TargetType="TextBox">
+            <Setter Property="Height" Value="38"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="10,8"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="BorderBrush" Value="#2196F3"/>
+                </Trigger>
+                <Trigger Property="IsFocused" Value="True">
+                    <Setter Property="BorderBrush" Value="#2196F3"/>
+                    <Setter Property="BorderThickness" Value="2"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="SuccessButtonStyle" TargetType="Button">
+            <Setter Property="Height" Value="45"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="Background" Value="#4CAF50"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Width" Value="140"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#45a049"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Border Margin="20" Background="White" CornerRadius="15" 
+            BorderBrush="#E0E0E0" BorderThickness="1" Padding="25">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="*"/>
+            </Grid.RowDefinitions>
+
+            <!-- Заголовок -->
+            <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                <TextBlock Text="🍽️" FontSize="28" Margin="0,0,10,0"/>
+                <TextBlock Text="НОВЫЙ СТОЛИК" Style="{StaticResource HeaderStyle}"/>
+            </StackPanel>
+
+            <!-- Номер столика -->
+            <TextBlock Grid.Row="1" Text="Номер столика" Style="{StaticResource LabelStyle}"/>
+            <TextBox x:Name="txtNumber" Grid.Row="2" Style="{StaticResource TextBoxStyle}" 
+                     ToolTip="Введите номер столика"/>
+
+            <!-- Кнопки -->
+            <StackPanel Grid.Row="3" Orientation="Horizontal" 
+                        HorizontalAlignment="Center" Margin="0,30,0,0">
+                <Button Content="✓ СОХРАНИТЬ" 
+                        Style="{StaticResource SuccessButtonStyle}"
+                        Margin="5" Click="btnSave_Click"/>
+                <Button Content="✗ ОТМЕНА" 
+                        Style="{StaticResource SuccessButtonStyle}"
+                        Background="#F44336" Width="120"
+                        Margin="5" Click="btnCancel_Click"/>
+            </StackPanel>
+        </Grid>
+    </Border>
+</Window>

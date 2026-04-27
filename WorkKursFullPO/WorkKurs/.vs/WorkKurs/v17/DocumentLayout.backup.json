@@ -1,0 +1,64 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AGATS\\MDK C#\\WorkKurs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|d:\\agats\\mdk c#\\workkurs\\updatetable.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:updatetable.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|d:\\agats\\mdk c#\\workkurs\\updateclient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:updateclient.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 249,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UpdateTable.xaml",
+              "DocumentMoniker": "D:\\AGATS\\MDK C#\\WorkKurs\\UpdateTable.xaml",
+              "RelativeDocumentMoniker": "UpdateTable.xaml",
+              "ToolTip": "D:\\AGATS\\MDK C#\\WorkKurs\\UpdateTable.xaml",
+              "RelativeToolTip": "UpdateTable.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T13:41:56.593Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateClient.xaml",
+              "DocumentMoniker": "D:\\AGATS\\MDK C#\\WorkKurs\\UpdateClient.xaml",
+              "RelativeDocumentMoniker": "UpdateClient.xaml",
+              "ToolTip": "D:\\AGATS\\MDK C#\\WorkKurs\\UpdateClient.xaml",
+              "RelativeToolTip": "UpdateClient.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-09T13:41:53.669Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

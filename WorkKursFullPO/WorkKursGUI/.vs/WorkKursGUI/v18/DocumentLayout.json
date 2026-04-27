@@ -1,0 +1,126 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|e:\\agats\\mdk c#\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\workkursgui\\edittablewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:edittablewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\addbookingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:addbookingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\addbookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:addbookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|e:\\agats\\mdk c#\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\workkursgui\\addtablewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:addtablewindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|e:\\agats\\mdk c#\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\workkursgui\\editbookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:editbookingwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\editbookingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:editbookingwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditTableWindow.xaml",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\EditTableWindow.xaml",
+              "RelativeDocumentMoniker": "EditTableWindow.xaml",
+              "ToolTip": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\EditTableWindow.xaml",
+              "RelativeToolTip": "EditTableWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T10:42:12.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AddTableWindow.xaml.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\AddTableWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddTableWindow.xaml.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\AddTableWindow.xaml.cs",
+              "RelativeToolTip": "AddTableWindow.xaml.cs",
+              "ViewState": "AgIAADQAAAAAAAAAAAAcwFYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:40:20.095Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AddBookingWindow.xaml.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\AddBookingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "AddBookingWindow.xaml.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\AddBookingWindow.xaml.cs",
+              "RelativeToolTip": "AddBookingWindow.xaml.cs",
+              "ViewState": "AgIAANkAAAAAAAAAAAAcwPMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:39:12.317Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddBookingWindow.xaml",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\AddBookingWindow.xaml",
+              "RelativeDocumentMoniker": "AddBookingWindow.xaml",
+              "ToolTip": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\AddBookingWindow.xaml",
+              "RelativeToolTip": "AddBookingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T10:39:12.348Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditBookingWindow.xaml.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\EditBookingWindow.xaml.cs",
+              "RelativeDocumentMoniker": "EditBookingWindow.xaml.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\EditBookingWindow.xaml.cs",
+              "RelativeToolTip": "EditBookingWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T10:39:12.401Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EditBookingWindow.xaml",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\EditBookingWindow.xaml",
+              "RelativeDocumentMoniker": "EditBookingWindow.xaml",
+              "ToolTip": "E:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u0442\\WorkKursGUI\\EditBookingWindow.xaml",
+              "RelativeToolTip": "EditBookingWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-13T10:39:12.482Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

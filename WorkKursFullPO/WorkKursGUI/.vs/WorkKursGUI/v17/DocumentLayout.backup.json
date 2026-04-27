@@ -1,0 +1,96 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|d:\\agats\\mdk c#\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\workkursgui\\edittablewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:edittablewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|d:\\agats\\mdk c#\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\workkursgui\\addtablewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:addtablewindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|d:\\agats\\mdk c#\\\u043A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\workkursgui\\editclientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:editclientwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{8AE70028-A8B7-4828-A57B-230795294128}|WorkKursGUI.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EditTableWindow.xaml",
+              "DocumentMoniker": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\EditTableWindow.xaml",
+              "RelativeDocumentMoniker": "EditTableWindow.xaml",
+              "ToolTip": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\EditTableWindow.xaml",
+              "RelativeToolTip": "EditTableWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T10:36:54.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AddTableWindow.xaml",
+              "DocumentMoniker": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\AddTableWindow.xaml",
+              "RelativeDocumentMoniker": "AddTableWindow.xaml",
+              "ToolTip": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\AddTableWindow.xaml",
+              "RelativeToolTip": "AddTableWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T10:36:41.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EditClientWindow.xaml",
+              "DocumentMoniker": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\EditClientWindow.xaml",
+              "RelativeDocumentMoniker": "EditClientWindow.xaml",
+              "ToolTip": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\EditClientWindow.xaml",
+              "RelativeToolTip": "EditClientWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-21T10:29:42.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "D:\\AGATS\\MDK C#\\\u041A\u0443\u0440\u0441\u043E\u0432\u0430\u044F \u043A\u043E\u043C\u043F\u043B\u0435\u043A\u04421.2\\WorkKursGUI\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-20T07:12:09.418Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

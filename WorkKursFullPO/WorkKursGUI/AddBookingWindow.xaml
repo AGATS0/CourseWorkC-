@@ -1,0 +1,202 @@
+﻿<Window x:Class="WorkKursGUI.AddBookingWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Добавление бронирования" 
+        Height="900" Width="500" 
+        WindowStartupLocation="CenterOwner"
+        ResizeMode="NoResize"
+        Background="#F5F5F5">
+
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Заголовок -->
+        <TextBlock Grid.Row="0" Text="Добавление бронирования" 
+                   FontSize="18" FontWeight="Bold" Foreground="#2C3E50"
+                   HorizontalAlignment="Center" Margin="0,0,0,15"/>
+
+        <!-- ПОИСК КЛИЕНТА -->
+        <GroupBox Grid.Row="1" Header="Поиск клиента" Margin="0,0,0,10" Padding="5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBox x:Name="txtClientSearch" Grid.Row="0" Grid.Column="0" 
+                         Height="30" Margin="0,5,5,5" 
+                         TextChanged="txtClientSearch_TextChanged"
+                         ToolTip="Введите ФИО или телефон для поиска"/>
+                <Button x:Name="btnNewClient" Grid.Row="0" Grid.Column="1" 
+                        Content="Новый" 
+                        Width="80" Height="30" Margin="0,5,0,5"
+                        Background="#4CAF50" Foreground="White"
+                        Click="btnNewClient_Click"/>
+
+                <ListBox x:Name="lstClients" Grid.Row="1" Grid.ColumnSpan="2" 
+                         Height="80" Margin="0,5,0,0"
+                         DisplayMemberPath="DisplayName"
+                         SelectionChanged="lstClients_SelectionChanged"/>
+            </Grid>
+        </GroupBox>
+
+        <!-- Информация о выбранном клиенте -->
+        <GroupBox Grid.Row="2" Header="Информация о клиенте" Margin="0,0,0,10" Padding="5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="100"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="ФИО:" Margin="3" FontWeight="Bold"/>
+                <TextBlock x:Name="txtSelectedFIO" Grid.Row="0" Grid.Column="1" Margin="3"/>
+
+                <TextBlock Grid.Row="1" Grid.Column="0" Text="Телефон:" Margin="3" FontWeight="Bold"/>
+                <TextBlock x:Name="txtSelectedPhone" Grid.Row="1" Grid.Column="1" Margin="3"/>
+
+                <TextBlock Grid.Row="2" Grid.Column="0" Text="Email:" Margin="3" FontWeight="Bold"/>
+                <TextBlock x:Name="txtSelectedEmail" Grid.Row="2" Grid.Column="1" Margin="3"/>
+            </Grid>
+        </GroupBox>
+
+        <!-- Дата и время -->
+        <GroupBox Grid.Row="3" Header="Дата и время бронирования" Margin="0,0,0,10" Padding="5">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="Auto"/>
+                </Grid.RowDefinitions>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="80"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <TextBlock Grid.Row="0" Grid.Column="0" Text="Дата:" Margin="3" FontWeight="Bold" VerticalAlignment="Center"/>
+                <DatePicker x:Name="dpBookingDate" Grid.Row="0" Grid.Column="1" 
+                           Height="30" Margin="3"
+                          />
+
+                <TextBlock Grid.Row="1" Grid.Column="0" Text="Время:" Margin="3" FontWeight="Bold" VerticalAlignment="Center"/>
+                <ComboBox x:Name="cmbBookingTime" Grid.Row="1" Grid.Column="1" 
+                          Height="30" Margin="3" IsEditable="True" Text="18:00">
+                    <ComboBoxItem Content="9:00"/>
+                    <ComboBoxItem Content="9:30"/>
+                    <ComboBoxItem Content="10:00"/>
+                    <ComboBoxItem Content="10:30"/>
+                    <ComboBoxItem Content="11:00"/>
+                    <ComboBoxItem Content="11:30"/>
+                    <ComboBoxItem Content="12:00"/>
+                    <ComboBoxItem Content="12:30"/>
+                    <ComboBoxItem Content="13:00"/>
+                    <ComboBoxItem Content="13:30"/>
+                    <ComboBoxItem Content="14:00"/>
+                    <ComboBoxItem Content="14:30"/>
+                    <ComboBoxItem Content="15:00"/>
+                    <ComboBoxItem Content="15:30"/>
+                    <ComboBoxItem Content="16:00"/>
+                    <ComboBoxItem Content="16:30"/>
+                    <ComboBoxItem Content="17:00"/>
+                    <ComboBoxItem Content="17:30"/>
+                    <ComboBoxItem Content="18:00"/>
+                    <ComboBoxItem Content="18:30"/>
+                    <ComboBoxItem Content="19:00"/>
+                    <ComboBoxItem Content="19:30"/>
+                    <ComboBoxItem Content="20:00"/>
+                    <ComboBoxItem Content="20:30"/>
+                    <ComboBoxItem Content="21:00"/>
+                    <ComboBoxItem Content="21:30"/>
+                    <ComboBoxItem Content="22:00"/>
+                    <ComboBoxItem Content="22:30"/>
+                    <ComboBoxItem Content="23:00"/>
+                </ComboBox>
+            </Grid>
+        </GroupBox>
+
+        <!-- Кнопка проверки -->
+        <Button Grid.Row="4" 
+                Content="Проверить доступные столики" 
+                Height="35"
+                Background="#2196F3"
+                Foreground="White"
+                FontWeight="Bold"
+                Margin="0,5,0,10"
+                Click="btnCheckTables_Click"/>
+
+        <!-- Доступные столики -->
+        <GroupBox Grid.Row="5" Header="Доступные столики" Margin="0,0,0,10" Padding="5"
+                  x:Name="grpTables" Visibility="Collapsed">
+            <Grid>
+                <Grid.RowDefinitions>
+                    <RowDefinition Height="Auto"/>
+                    <RowDefinition Height="*"/>
+                </Grid.RowDefinitions>
+
+                <TextBox x:Name="txtTableSearch" Grid.Row="0" 
+                         Height="25" Margin="3" 
+                         TextChanged="txtTableSearch_TextChanged"
+                         ToolTip="Поиск по номеру столика"/>
+
+                <ListBox x:Name="lstTables" Grid.Row="1" 
+                         Height="120" Margin="3"
+                         SelectionChanged="lstTables_SelectionChanged">
+                    <ListBox.ItemTemplate>
+                        <DataTemplate>
+                            <Border BorderBrush="LightGray" BorderThickness="1" Margin="2" Padding="5"
+                                    Background="LightGreen" CornerRadius="3">
+                                <Grid>
+                                    <Grid.ColumnDefinitions>
+                                        <ColumnDefinition Width="Auto"/>
+                                        <ColumnDefinition Width="*"/>
+                                    </Grid.ColumnDefinitions>
+                                    <TextBlock Grid.Column="0" Text="Столик №" FontWeight="Bold"/>
+                                    <TextBlock Grid.Column="1" Text="{Binding DisplayText}" FontWeight="Bold"/>
+                                </Grid>
+                            </Border>
+                        </DataTemplate>
+                    </ListBox.ItemTemplate>
+                </ListBox>
+            </Grid>
+        </GroupBox>
+
+        <!-- Выбранный столик -->
+        <GroupBox Grid.Row="6" Header="Выбранный столик" Margin="0,0,0,10" Padding="5">
+            <TextBlock x:Name="txtSelectedTable" FontSize="14" FontWeight="Bold" Padding="3"/>
+        </GroupBox>
+
+        <!-- Кнопки -->
+        <StackPanel Grid.Row="7" Orientation="Horizontal" 
+                    HorizontalAlignment="Center" Margin="0,10,0,0">
+            <Button Content="Создать бронирование" 
+                    Width="150" Height="35"
+                    Background="#4CAF50"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Margin="0,0,10,0"
+                    Click="btnSave_Click"/>
+            <Button Content="Отмена" 
+                    Width="100" Height="35"
+                    Background="#f44336"
+                    Foreground="White"
+                    FontWeight="Bold"
+                    Click="btnCancel_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

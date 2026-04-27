@@ -1,0 +1,151 @@
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.AssemblyReference.cache
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\MainWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\App.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.cache
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.lref
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddBookingWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddBookingWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddTableWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditBookingWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditClientWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditTableWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddClientWindow.g.cs
+D:\AGATS\MDK C#\WorkKursGUI\bin\Debug\WorkKursGUI.exe.config
+D:\AGATS\MDK C#\WorkKursGUI\bin\Debug\WorkKursGUI.exe
+D:\AGATS\MDK C#\WorkKursGUI\bin\Debug\WorkKursGUI.pdb
+D:\AGATS\MDK C#\WorkKursGUI\bin\Debug\Newtonsoft.Json.dll
+D:\AGATS\MDK C#\WorkKursGUI\bin\Debug\Newtonsoft.Json.xml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddTableWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditBookingWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditClientWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditTableWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\MainWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddClientWindow.baml
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.g.resources
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.Properties.Resources.resources
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.GenerateResource.cache
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CoreCompileInputs.cache
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKurs.7941DE3F.Up2Date
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.exe
+D:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.pdb
+E:\AGATS\MDK C#\WorkKursGUI\bin\Debug\WorkKursGUI.exe.config
+E:\AGATS\MDK C#\WorkKursGUI\bin\Debug\WorkKursGUI.exe
+E:\AGATS\MDK C#\WorkKursGUI\bin\Debug\WorkKursGUI.pdb
+E:\AGATS\MDK C#\WorkKursGUI\bin\Debug\Newtonsoft.Json.dll
+E:\AGATS\MDK C#\WorkKursGUI\bin\Debug\Newtonsoft.Json.xml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.AssemblyReference.cache
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddBookingWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddBookingWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddTableWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditBookingWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditClientWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditTableWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\MainWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddClientWindow.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\App.g.cs
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.cache
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.lref
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddTableWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditBookingWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditClientWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\EditTableWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\MainWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\AddClientWindow.baml
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.g.resources
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.Properties.Resources.resources
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.GenerateResource.cache
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CoreCompileInputs.cache
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.exe
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.pdb
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.SuggestedBindingRedirects.cache
+E:\AGATS\MDK C#\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CopyComplete
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\WorkKursGUI.exe.config
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\WorkKursGUI.exe
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\WorkKursGUI.pdb
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\Newtonsoft.Json.dll
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\Newtonsoft.Json.xml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.AssemblyReference.cache
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddBookingWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddTableWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditBookingWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditClientWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditTableWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddClientWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddBookingWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddTableWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditBookingWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditClientWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditTableWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\MainWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddClientWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\App.g.cs
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.cache
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.lref
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\MainWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.g.resources
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.Properties.Resources.resources
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.GenerateResource.cache
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CoreCompileInputs.cache
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKurs.7941DE3F.Up2Date
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.exe
+D:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.pdb
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\WorkKursGUI.exe.config
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\WorkKursGUI.exe
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\WorkKursGUI.pdb
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\Newtonsoft.Json.dll
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\bin\Debug\Newtonsoft.Json.xml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.AssemblyReference.cache
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddBookingWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddTableWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditBookingWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditClientWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditTableWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddClientWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddBookingWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddTableWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditBookingWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditClientWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\EditTableWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\MainWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\AddClientWindow.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\App.g.cs
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.cache
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.lref
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\MainWindow.baml
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.g.resources
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.Properties.Resources.resources
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.GenerateResource.cache
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CoreCompileInputs.cache
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CopyComplete
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.exe
+G:\AGATS\MDK C#\Курсовая комплект\WorkKursGUI\obj\Debug\WorkKursGUI.pdb
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\bin\Debug\WorkKursGUI.exe.config
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\bin\Debug\WorkKursGUI.exe
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\bin\Debug\WorkKursGUI.pdb
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\bin\Debug\Newtonsoft.Json.dll
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\bin\Debug\Newtonsoft.Json.xml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.AssemblyReference.cache
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\AddBookingWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\AddTableWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\EditBookingWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\EditClientWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\EditTableWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\AddClientWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\AddBookingWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\AddTableWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\EditBookingWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\EditClientWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\EditTableWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\MainWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\AddClientWindow.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\App.g.cs
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.cache
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI_MarkupCompile.lref
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\MainWindow.baml
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.g.resources
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.Properties.Resources.resources
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.GenerateResource.cache
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.csproj.CoreCompileInputs.cache
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKurs.7941DE3F.Up2Date
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.exe
+D:\AGATS\MDK C#\Курсовая комплект1.2\WorkKursGUI\obj\Debug\WorkKursGUI.pdb

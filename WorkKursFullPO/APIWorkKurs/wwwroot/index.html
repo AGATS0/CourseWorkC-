@@ -1,0 +1,619 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бронирование столика</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 500px;
+            width: 100%;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+
+        .header {
+            background: #2C3E50;
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+
+            .header h1 {
+                font-size: 28px;
+                margin-bottom: 5px;
+            }
+
+            .header p {
+                opacity: 0.8;
+                font-size: 14px;
+            }
+
+        .content {
+            padding: 30px;
+        }
+
+        .step {
+            display: none;
+        }
+
+            .step.active-step {
+                display: block;
+                animation: fadeIn 0.3s ease;
+            }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #2C3E50;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 12px 15px;
+            border: 2px solid #E0E0E0;
+            border-radius: 10px;
+            font-size: 16px;
+            transition: all 0.3s;
+        }
+
+            input:focus, select:focus {
+                outline: none;
+                border-color: #667eea;
+            }
+
+        button {
+            width: 100%;
+            padding: 14px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s;
+            margin-top: 10px;
+        }
+
+            button:hover {
+                transform: translateY(-2px);
+            }
+
+            button:active {
+                transform: translateY(0);
+            }
+
+        .back-button {
+            background: #95a5a6;
+            margin-top: 10px;
+        }
+
+        .error {
+            color: #e74c3c;
+            font-size: 12px;
+            margin-top: 5px;
+        }
+
+        .success {
+            text-align: center;
+        }
+
+        .success-icon {
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .success h3 {
+            color: #27ae60;
+            margin-bottom: 15px;
+        }
+
+        .booking-details {
+            background: #f8f9fa;
+            padding: 15px;
+            border-radius: 10px;
+            margin: 20px 0;
+            text-align: left;
+        }
+
+        .table-list {
+            max-height: 200px;
+            overflow-y: auto;
+            border: 1px solid #E0E0E0;
+            border-radius: 10px;
+            padding: 10px;
+        }
+
+        .table-item {
+            padding: 12px;
+            margin: 5px 0;
+            border: 1px solid #E0E0E0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.2s;
+        }
+
+            .table-item:hover {
+                background: #f0f0f0;
+                border-color: #667eea;
+            }
+
+            .table-item.selected {
+                background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+                color: white;
+                border-color: transparent;
+            }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #667eea;
+            display: none;
+        }
+
+        .auth-switch {
+            text-align: center;
+            margin-top: 15px;
+            color: #667eea;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+            .auth-switch:hover {
+                text-decoration: underline;
+            }
+
+        .user-info {
+            background: #ecf0f1;
+            padding: 10px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logout-btn {
+            background: #e74c3c;
+            padding: 5px 15px;
+            width: auto;
+            margin: 0;
+        }
+
+        .code-input-group {
+            display: flex;
+            gap: 10px;
+        }
+
+            .code-input-group input {
+                flex: 1;
+            }
+
+            .code-input-group button {
+                width: auto;
+                padding: 12px 20px;
+                white-space: nowrap;
+            }
+
+        .timer {
+            color: #667eea;
+            font-size: 14px;
+            margin-top: 8px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🍽️ Бронирование столика</h1>
+            <p>Забронируйте столик за 2 минуты</p>
+        </div>
+
+        <div class="content">
+            <!-- Шаг 1: Авторизация -->
+            <div id="stepAuth" class="step">
+                <div id="loginForm">
+                    <h3>Вход по SMS</h3>
+                    <div class="form-group">
+                        <label>📱 Номер телефона</label>
+                        <div class="code-input-group">
+                            <input type="tel" id="phone" placeholder="+7 999 123-45-67" autocomplete="off">
+                            <button onclick="sendCode()" id="sendCodeBtn">Отправить код</button>
+                        </div>
+                        <div id="phoneError" class="error"></div>
+                    </div>
+
+                    <div class="form-group" id="codeGroup" style="display: none;">
+                        <label>🔐 Код из SMS</label>
+                        <div class="code-input-group">
+                            <input type="text" id="smsCode" placeholder="Введите 6-значный код" maxlength="6">
+                            <button onclick="verifyCode()" id="verifyBtn">Войти</button>
+                        </div>
+                        <div id="timer" class="timer"></div>
+                        <div id="codeError" class="error"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Шаг 2: Выбор даты, времени и гостей -->
+            <div id="stepBooking" class="step">
+                <div class="user-info" id="userInfo"></div>
+
+                <div class="form-group">
+                    <label>📅 Дата бронирования</label>
+                    <input type="date" id="date" min="">
+                </div>
+
+                <div class="form-group">
+                    <label>⏰ Время</label>
+                    <select id="time">
+                        <option>12:00</option>
+                        <option>12:30</option>
+                        <option>13:00</option>
+                        <option>13:30</option>
+                        <option>14:00</option>
+                        <option>14:30</option>
+                        <option>15:00</option>
+                        <option>15:30</option>
+                        <option>16:00</option>
+                        <option>16:30</option>
+                        <option>17:00</option>
+                        <option>17:30</option>
+                        <option>18:00</option>
+                        <option>18:30</option>
+                        <option>19:00</option>
+                        <option>19:30</option>
+                        <option>20:00</option>
+                        <option>20:30</option>
+                        <option>21:00</option>
+                        <option>21:30</option>
+                        <option>22:00</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>👥 Количество гостей</label>
+                    <select id="guests">
+                        <option>1 человек</option>
+                        <option>2 человека</option>
+                        <option>3 человека</option>
+                        <option>4 человека</option>
+                        <option>5 человек</option>
+                        <option>6+ человек</option>
+                    </select>
+                </div>
+
+                <button onclick="checkAvailability()">Продолжить →</button>
+                <button class="back-button" onclick="logout()">🚪 Выйти</button>
+            </div>
+
+            <!-- Шаг 3: Выбор столика -->
+            <div id="stepTable" class="step">
+                <h3>🍽️ Выберите столик</h3>
+                <div id="tablesList" class="table-list"></div>
+                <button onclick="createBooking()">Забронировать</button>
+                <button class="back-button" onclick="showStep('stepBooking')">← Назад</button>
+            </div>
+
+            <!-- Шаг 4: Успех -->
+            <div id="stepSuccess" class="step">
+                <div class="success">
+                    <div class="success-icon">✅</div>
+                    <h3>Бронирование успешно создано!</h3>
+                    <div class="booking-details" id="successDetails"></div>
+                    <button onclick="resetForm()">Новое бронирование</button>
+                    <button class="back-button" onclick="logout()">Выйти</button>
+                </div>
+            </div>
+
+            <!-- Загрузка -->
+            <div id="loading" class="loading">
+                ⏳ Загрузка...
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const apiBase = 'http://localhost:5245/api';
+        let selectedDate, selectedTime, selectedGuests, availableTables, selectedTableId;
+        let countdownInterval = null;
+
+        // Устанавливаем минимальную дату
+        const today = new Date().toISOString().split('T')[0];
+        document.getElementById('date').min = today;
+        document.getElementById('date').value = today;
+
+        function showLoading(show) {
+            document.getElementById('loading').style.display = show ? 'block' : 'none';
+        }
+
+        function showStep(stepId) {
+            document.querySelectorAll('.step').forEach(el => el.classList.remove('active-step'));
+            document.getElementById(stepId).classList.add('active-step');
+        }
+
+        // Проверка авторизации при загрузке
+        async function checkAuth() {
+            try {
+                const response = await fetch(`${apiBase}/auth/me`, {
+                    credentials: 'include'
+                });
+                const data = await response.json();
+
+                if (data.isAuthenticated) {
+                    document.getElementById('userInfo').innerHTML = `
+                            <span>👤 ${data.phone || 'Клиент'}</span>
+                            <button class="logout-btn" onclick="logout()">Выйти</button>
+                        `;
+                    showStep('stepBooking');
+                } else {
+                    showStep('stepAuth');
+                }
+            } catch (e) {
+                showStep('stepAuth');
+            }
+        }
+
+        // Отправка SMS кода
+        async function sendCode() {
+            const phone = document.getElementById('phone').value;
+            const phoneError = document.getElementById('phoneError');
+
+            if (!phone) {
+                phoneError.textContent = 'Введите номер телефона';
+                return;
+            }
+
+            phoneError.textContent = '';
+            showLoading(true);
+
+            try {
+                const response = await fetch(`${apiBase}/auth/send-code`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ phone: phone })
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.message || 'Ошибка отправки кода');
+                }
+
+                document.getElementById('codeGroup').style.display = 'block';
+
+                const sendBtn = document.getElementById('sendCodeBtn');
+                sendBtn.disabled = true;
+
+                let timeLeft = 60;
+                const timerDiv = document.getElementById('timer');
+
+                if (countdownInterval) clearInterval(countdownInterval);
+
+                countdownInterval = setInterval(() => {
+                    if (timeLeft <= 0) {
+                        clearInterval(countdownInterval);
+                        sendBtn.disabled = false;
+                        timerDiv.textContent = '';
+                    } else {
+                        timerDiv.textContent = `Повторная отправка через ${timeLeft} секунд`;
+                        timeLeft--;
+                    }
+                }, 1000);
+
+                alert(`Код отправлен! ${data.debugCode ? 'Код для теста: ' + data.debugCode : ''}`);
+
+            } catch (error) {
+                phoneError.textContent = error.message;
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Проверка кода
+        async function verifyCode() {
+            const phone = document.getElementById('phone').value;
+            const code = document.getElementById('smsCode').value;
+            const codeError = document.getElementById('codeError');
+
+            if (!code || code.length < 4) {
+                codeError.textContent = 'Введите полученный код';
+                return;
+            }
+
+            codeError.textContent = '';
+            showLoading(true);
+
+            try {
+                const response = await fetch(`${apiBase}/auth/verify-code`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ phone: phone, code: code }),
+                    credentials: 'include'
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.message || 'Неверный код');
+                }
+
+                if (countdownInterval) clearInterval(countdownInterval);
+
+                // Перезагружаем страницу для обновления состояния
+                window.location.reload();
+
+            } catch (error) {
+                codeError.textContent = error.message;
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Проверка доступности столиков
+        async function checkAvailability() {
+            selectedDate = document.getElementById('date').value;
+            selectedTime = document.getElementById('time').value;
+            selectedGuests = document.getElementById('guests').value;
+
+            if (!selectedDate) {
+                alert('Выберите дату');
+                return;
+            }
+
+            showLoading(true);
+
+            try {
+                const response = await fetch(`${apiBase}/bookings/available-tables?date=${selectedDate}&time=${selectedTime}`);
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.message || 'Ошибка проверки');
+                }
+
+                availableTables = data.availableTables;
+
+                if (availableTables.length === 0) {
+                    alert('😞 На выбранное время нет свободных столиков. Попробуйте другое время.');
+                    showLoading(false);
+                    return;
+                }
+
+                const tablesDiv = document.getElementById('tablesList');
+                tablesDiv.innerHTML = '';
+
+                availableTables.forEach((table, index) => {
+                    const tableDiv = document.createElement('div');
+                    tableDiv.className = 'table-item';
+                    if (index === 0) tableDiv.classList.add('selected');
+                    tableDiv.innerHTML = `
+                            <strong>Столик №${table.numberTable}</strong><br>
+                            <small>💺 Вместимость: до ${table.capacity || 6} человек</small>
+                        `;
+                    tableDiv.onclick = () => {
+                        document.querySelectorAll('.table-item').forEach(el => el.classList.remove('selected'));
+                        tableDiv.classList.add('selected');
+                        selectedTableId = table.tableId;
+                    };
+                    tablesDiv.appendChild(tableDiv);
+                });
+
+                selectedTableId = availableTables[0].tableId;
+                showStep('stepTable');
+
+            } catch (error) {
+                alert('Ошибка: ' + error.message);
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Создание бронирования
+        async function createBooking() {
+            if (!selectedTableId) {
+                alert('Выберите столик');
+                return;
+            }
+
+            showLoading(true);
+
+            try {
+                const response = await fetch(`${apiBase}/bookings`, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        tableId: selectedTableId,
+                        bookingDate: selectedDate,
+                        bookingTime: selectedTime + ":00"
+                    }),
+                    credentials: 'include'
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.message || data.error || 'Ошибка создания брони');
+                }
+
+                document.getElementById('successDetails').innerHTML = `
+                        <p><strong>📅 Дата:</strong> ${selectedDate}</p>
+                        <p><strong>⏰ Время:</strong> ${selectedTime}</p>
+                        <p><strong>🍽️ Столик:</strong> №${availableTables.find(t => t.tableId === selectedTableId)?.numberTable}</p>
+                        <p><strong>👤 Имя:</strong> ${data.details?.client || '—'}</p>
+                        <p style="margin-top: 10px; color: #27ae60;"><strong>Статус:</strong> Подтверждено</p>
+                    `;
+
+                showStep('stepSuccess');
+
+            } catch (error) {
+                alert('Ошибка: ' + error.message);
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        // Выход
+        async function logout() {
+            if (confirm('Выйти из аккаунта?')) {
+                try {
+                    await fetch(`${apiBase}/auth/logout`, {
+                        method: 'POST',
+                        credentials: 'include'
+                    });
+                    window.location.reload();
+                } catch (e) {
+                    window.location.reload();
+                }
+            }
+        }
+
+        // Сброс формы
+        function resetForm() {
+            selectedTableId = null;
+            document.getElementById('date').value = today;
+            document.getElementById('time').value = '18:00';
+            showStep('stepBooking');
+        }
+
+        // Запускаем проверку авторизации
+        checkAuth();
+    </script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+﻿<Window x:Class="WorkKurs.CreateClient"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WorkKurs"
+        mc:Ignorable="d"
+        Title="Добавление клиента" 
+        Height="500" Width="450"
+        WindowStartupLocation="CenterOwner"
+        Background="#F0F2F5"
+        BorderBrush="#2196F3"
+        BorderThickness="1"
+        FontFamily="Segoe UI">
+
+    <Window.Resources>
+        <Style x:Key="ModernTextBox" TargetType="TextBox">
+            <Setter Property="Height" Value="35"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="Padding" Value="10,5"/>
+            <Setter Property="BorderBrush" Value="#E0E0E0"/>
+            <Setter Property="BorderThickness" Value="1"/>
+            <Setter Property="Background" Value="White"/>
+            <Setter Property="Margin" Value="0,5,0,15"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="BorderBrush" Value="#2196F3"/>
+                </Trigger>
+                <Trigger Property="IsFocused" Value="True">
+                    <Setter Property="BorderBrush" Value="#2196F3"/>
+                    <Setter Property="BorderThickness" Value="2"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+
+        <Style x:Key="ModernLabel" TargetType="Label">
+            <Setter Property="FontSize" Value="13"/>
+            <Setter Property="FontWeight" Value="SemiBold"/>
+            <Setter Property="Foreground" Value="#2C3E50"/>
+            <Setter Property="Padding" Value="5,0,0,5"/>
+        </Style>
+
+        <Style x:Key="ModernButton" TargetType="Button">
+            <Setter Property="Height" Value="45"/>
+            <Setter Property="FontSize" Value="14"/>
+            <Setter Property="FontWeight" Value="Bold"/>
+            <Setter Property="Background" Value="#2196F3"/>
+            <Setter Property="Foreground" Value="White"/>
+            <Setter Property="BorderThickness" Value="0"/>
+            <Setter Property="Cursor" Value="Hand"/>
+            <Setter Property="Margin" Value="0,20,0,0"/>
+            <Style.Triggers>
+                <Trigger Property="IsMouseOver" Value="True">
+                    <Setter Property="Background" Value="#1976D2"/>
+                </Trigger>
+                <Trigger Property="IsPressed" Value="True">
+                    <Setter Property="Background" Value="#0D47A1"/>
+                </Trigger>
+            </Style.Triggers>
+        </Style>
+    </Window.Resources>
+
+    <Border Margin="20" Background="White" CornerRadius="12" 
+            BorderBrush="#E0E0E0" BorderThickness="1"
+            Padding="25" Effect="{Binding}">
+
+        <Grid>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+
+            <StackPanel Grid.Row="0" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                <TextBlock Text="👤" FontSize="28" Margin="0,0,10,0"/>
+                <TextBlock Text="Новый клиент" FontSize="22" FontWeight="Bold" Foreground="#2C3E50"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="1">
+                <Label Content="ФИО клиента" Style="{StaticResource ModernLabel}"/>
+                <TextBox x:Name="BoxForFio" Style="{StaticResource ModernTextBox}" 
+                         ToolTip="Введите фамилию, имя и отчество"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="2">
+                <Label Content="Номер телефона" Style="{StaticResource ModernLabel}"/>
+                <TextBox x:Name="BoxForPhone" Style="{StaticResource ModernTextBox}" 
+                         ToolTip="Введите номер телефона (только цифры)" TextChanged="BoxForPhone_TextChanged"/>
+            </StackPanel>
+
+            <StackPanel Grid.Row="3">
+                <Label Content="Электронная почта" Style="{StaticResource ModernLabel}"/>
+                <TextBox x:Name="BoxForEmail" Style="{StaticResource ModernTextBox}" 
+                         ToolTip="Введите email адрес"/>
+            </StackPanel>
+
+            <Button Grid.Row="4" 
+                    Content="➕ Добавить клиента" 
+                    Style="{StaticResource ModernButton}" Click="Button_Insert"/>
+        </Grid>
+    </Border>
+</Window>

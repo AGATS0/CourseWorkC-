@@ -1,0 +1,138 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\AGATS\\MDK C#\\WorkKurs\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|e:\\agats\\mdk c#\\workkurs\\contexts\\contexts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:contexts\\contexts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|E:\\AGATS\\MDK C#\\WorkKurs\\updatetable.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:updatetable.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|E:\\AGATS\\MDK C#\\WorkKurs\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|E:\\AGATS\\MDK C#\\WorkKurs\\create.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:create.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|E:\\AGATS\\MDK C#\\WorkKurs\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|E:\\AGATS\\MDK C#\\WorkKurs\\create.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:create.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|E:\\AGATS\\MDK C#\\WorkKurs\\updatetable.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{ADC402C1-EE6F-4CE8-913F-F9805BAFA24B}|WorkKurs.csproj|solutionrelative:updatetable.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Contexts.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\Contexts\\Contexts.cs",
+              "RelativeDocumentMoniker": "Contexts\\Contexts.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\Contexts\\Contexts.cs",
+              "RelativeToolTip": "Contexts\\Contexts.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAUwCEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:03:02.576Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Create.xaml.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\Create.xaml.cs",
+              "RelativeDocumentMoniker": "Create.xaml.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\Create.xaml.cs",
+              "RelativeToolTip": "Create.xaml.cs",
+              "ViewState": "AgIAADEAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:03:09.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.xaml",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\Create.xaml",
+              "RelativeDocumentMoniker": "Create.xaml",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\Create.xaml",
+              "RelativeToolTip": "Create.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T15:03:09.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UpdateTable.xaml.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\UpdateTable.xaml.cs",
+              "RelativeDocumentMoniker": "UpdateTable.xaml.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\UpdateTable.xaml.cs",
+              "RelativeToolTip": "UpdateTable.xaml.cs",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAmwG4AAAANAAAAAAAAAA==",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAICSURBVDhP7ZRPiBJRHMe/M46DPZqhMVHpDwvbKCwahFuCJLXQYSGWEDzlpWNIp\u002B4R0TnongSe6mQIsoiHpfGk3QqSgfYkuIO6uPgv9fnn2WmGUVgQ2kOHPvAO3/f9vi/8Ho/Hwcbbw18HLoEv7HgJHBx78vjOjYLd3wTeLnY8BP7LIj5\u002Ba6HWmrwq/jh5avc3gcOLozemCPlJIOQnqaPjHh5sy3i07dK26HE5m81aBwRBgKqqSCQSA0rph3g8PrBMAAI4btcUreHM5\u002BpMMJkznA5nEB2X9hRF2QuFQtaBTqeD0WiEer1\u002B5vP5TiuVSikWi7VMn7OSAA6/Nw4GdFl499VAateD/aAEL\u002BEwnU6tTLFYRKlUgizLSCaTkCTpmaIoX8Lh8BDrd/izOcJJf4qXD69hPyjjqguYzWb2CACAMYZ\u002Bv49cLgfDMN6Px\u002BPnprdSGPUAUS9D9KYLV0SGJVtguVzaIxZmabVadefzecncd9hD9\u002B/eDv4\u002Ba6VubV2H4ODBGLPbAACO4\u002BB2uxEIBKCqKgzDQKPRKNdqNQ3rhZIkBdvtdioSiUAURbtlYZaZS9d1NJvNsq7rGtZHppSCUnrumJuwUngR/C/8e/79QsEuCCHgeR6app37sNfp9XoghFh65bdJp9P35vP56263i8ViYbfORZZlOJ3Oz5lM5tO6dyH8AT44umB0ILjzAAAAAElFTkSuQmCC",
+              "WhenOpened": "2026-01-12T15:03:09.741Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UpdateTable.xaml",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\UpdateTable.xaml",
+              "RelativeDocumentMoniker": "UpdateTable.xaml",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\UpdateTable.xaml",
+              "RelativeToolTip": "UpdateTable.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T15:03:09.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-01-12T15:03:09.742Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\AGATS\\MDK C#\\WorkKurs\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "MainWindow.xaml.cs",
+              "ToolTip": "E:\\AGATS\\MDK C#\\WorkKurs\\MainWindow.xaml.cs",
+              "RelativeToolTip": "MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-12T15:03:09.743Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

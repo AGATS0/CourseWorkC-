@@ -1,0 +1,17 @@
+﻿<Window x:Class="WorkKurs.CreateTable"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WorkKurs"
+        mc:Ignorable="d"
+               Title="Создание нового стола" Height="270" Width="250">
+    <Grid>
+        <Button x:Name="ButtonCreateTable" Content="Создать" HorizontalAlignment="Center" Height="47" Margin="0,170,0,0" VerticalAlignment="Top" Width="132" Click="Button_Insert"  Background="#55A62A" Foreground = 'White'/>
+
+        <TextBox x:Name="TextboxForNumberTable" HorizontalAlignment="Center" Height="26" Margin="0,105,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="180" TextChanged="TextboxForNumberTable_TextChanged"/>
+        <Label Content="Введите номер нового столика" HorizontalAlignment="Center" Height="30" Margin="0,57,0,0" VerticalAlignment="Top" Width="182"/>
+
+
+    </Grid>
+</Window>

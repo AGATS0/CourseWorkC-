@@ -1,0 +1,29 @@
+{
+  "Files": [
+    {
+      "Id": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\bookings.html",
+      "PackagePath": "staticwebassets\\bookings.html"
+    },
+    {
+      "Id": "D:\\AGATS\\MDK C#\\Курсовая комплект1.2\\APIWorkKurs\\wwwroot\\index.html",
+      "PackagePath": "staticwebassets\\index.html"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.APIWorkKurs.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.APIWorkKurs.props",
+      "PackagePath": "build\\APIWorkKurs.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.APIWorkKurs.props",
+      "PackagePath": "buildMultiTargeting\\APIWorkKurs.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.APIWorkKurs.props",
+      "PackagePath": "buildTransitive\\APIWorkKurs.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

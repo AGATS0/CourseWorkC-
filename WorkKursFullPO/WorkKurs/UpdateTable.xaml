@@ -1,0 +1,18 @@
+﻿<Window x:Class="WorkKurs.UpdateTable"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WorkKurs"
+        mc:Ignorable="d"
+        Title="Изменение стола" Height="270" Width="250">
+    <Grid>
+        <Button x:Name="Button_Update_Table" Content="Сохранить" HorizontalAlignment="Center" Height="47" Margin="0,175,0,0" VerticalAlignment="Top" Width="132" Click="Button_Update_Table_Click"  Background="#55A62A" Foreground = 'White'/>
+
+        <TextBox x:Name="boxForNumberTable" HorizontalAlignment="Center" Height="26" Margin="0,127,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="147" TextChanged="boxForNumberTable_TextChanged"/>
+        <Label Content="Номер столика" HorizontalAlignment="Center" Height="28" Margin="0,82,0,0" VerticalAlignment="Top" Width="146"/>
+
+        <TextBox x:Name="boxForIdUpdateTable" HorizontalAlignment="Center" Height="26" Margin="0,38,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="146" IsEnabled="False" RenderTransformOrigin="0.496,0.572"/>
+        <Label Content="ID стола" HorizontalAlignment="Left" Height="28" Margin="36,-20,0,0" VerticalAlignment="Top" Width="147"/>
+    </Grid>
+</Window>

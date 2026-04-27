@@ -1,0 +1,84 @@
+﻿<Window x:Class="WorkKursGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+        xmlns:local="clr-namespace:WorkKursGUI"
+        mc:Ignorable="d" 
+        Title="Система бронирования столиков" 
+        Height="800" Width="1000"
+        WindowStartupLocation="CenterScreen"
+        Loaded="Window_Loaded">
+
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!-- НОВАЯ СЕКЦИЯ: Бронирования на сегодня -->
+        <GroupBox Grid.Row="0" Header="📋 Бронирования на сегодня" 
+                  Margin="0,0,0,10" Padding="10"
+                  BorderBrush="#FF8C00" BorderThickness="2">
+            <StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,5">
+                    <TextBlock Text="Текущая дата: " FontWeight="SemiBold"/>
+                    <TextBlock x:Name="txtTodayDate" 
+                              
+                              Foreground="#FF8C00" FontWeight="Bold" Margin="0,0,20,0"/>
+
+                    <TextBlock Text="Всего: " FontWeight="SemiBold"/>
+                    <TextBlock x:Name="txtTotalToday" Text="0" FontWeight="Bold" Margin="0,0,20,0"/>
+
+                    <TextBlock Text="Активных: " FontWeight="SemiBold"/>
+                    <TextBlock x:Name="txtActiveToday" Text="0" Foreground="Green" FontWeight="Bold"/>
+
+                    <Button x:Name="btnRefreshToday" Content="🔄 Обновить" 
+                            Width="100" Height="25" Margin="20,0,0,0"
+                            Click="btnRefreshToday_Click"/>
+                </StackPanel>
+
+                <DataGrid x:Name="dgTodayBookings" 
+                          Height="150" 
+                          AutoGenerateColumns="False"
+                          IsReadOnly="True"
+                          SelectionMode="Single">
+                    <DataGrid.Columns>
+                        <DataGridTextColumn Header="Время" Binding="{Binding TimeDisplay}" Width="80"/>
+                        <DataGridTextColumn Header="Клиент" Binding="{Binding ClientName}" Width="200"/>
+                        <DataGridTextColumn Header="Телефон" Binding="{Binding ClientPhone}" Width="120"/>
+                        <DataGridTextColumn Header="Столик" Binding="{Binding TableNumber, StringFormat='№\{0\}'}" Width="80"/>
+                        <DataGridTextColumn Header="Статус" Binding="{Binding Status}" Width="100"/>
+                    </DataGrid.Columns>
+                </DataGrid>
+            </StackPanel>
+        </GroupBox>
+
+        <!-- Панель управления -->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBlock Text="Таблица:" VerticalAlignment="Center" Margin="0,0,5,0"/>
+            <ComboBox x:Name="cmbEntity" Width="130" Margin="5,0" SelectedIndex="0">
+                <ComboBoxItem Content="Бронирования"/>
+                <ComboBoxItem Content="Столики"/>
+                <ComboBoxItem Content="Клиенты"/>
+            </ComboBox>
+            <Button Content="Загрузить" Width="100" Margin="5,0" Click="Load_Click"/>
+            <Button Content="Добавить" Width="100" Margin="5,0" Click="Add_Click"/>
+            <Button Content="Изменить" Width="100" Margin="5,0" Click="Edit_Click"/>
+            <Button Content="Удалить" Width="100" Margin="5,0" Click="Delete_Click"/>
+            <Button x:Name="btnClearPast" Content="🗑️ Очистить прошедшие" 
+                    Width="150" Margin="20,0,0,0"
+                    Background="#FF4444" Foreground="White"
+                    Click="btnClearPast_Click"/>
+        </StackPanel>
+
+        <!-- Основная таблица -->
+        <DataGrid x:Name="dataGrid" Grid.Row="2" 
+                  AutoGenerateColumns="True" 
+                  IsReadOnly="True"
+                  SelectionMode="Single"
+                  CanUserAddRows="False"
+                  CanUserDeleteRows="False"/>
+    </Grid>
+</Window>
